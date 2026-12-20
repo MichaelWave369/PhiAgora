@@ -8,12 +8,13 @@ def wav(path,hz,seconds):
         w.writeframes(b''.join(struct.pack('<h',int(1000*math.sin(2*math.pi*hz*i/8000))) for i in range(int(8000*seconds))))
 with tempfile.TemporaryDirectory() as d, sync_playwright() as p:
     path=Path(d);a=path/'fixture-a.wav';b=path/'fixture-b.wav';bad=path/'fixture-bad.wav'
-    wav(a,440,1.2);wav(b,550,8);bad.write_bytes(b'not audio')
+    wav(a,440,1.2);wav(b,550,60);bad.write_bytes(b'not audio')
     opts={'args':['--no-sandbox','--disable-dev-shm-usage','--mute-audio']}
     if os.environ.get('CHROMIUM_EXECUTABLE'):opts['executable_path']=os.environ['CHROMIUM_EXECUTABLE']
     browser=p.chromium.launch(**opts)
     ctx=browser.new_context(viewport={'width':390,'height':844})
     page=ctx.new_page(); errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+    page.clock.install()
     page.goto(os.environ.get('PHIAGORA_TEST_URL','http://127.0.0.1:4175/'))
     page.get_by_text('Ready. Press Play',exact=False).wait_for()
     assert page.evaluate('document.documentElement.scrollWidth === innerWidth')
@@ -45,9 +46,12 @@ with tempfile.TemporaryDirectory() as d, sync_playwright() as p:
     assert page.locator('audio').evaluate('(a)=>a.paused')
     page.locator('article').filter(has_text='fixture-b.wav').get_by_role('button',name='Play',exact=True).click()
     page.wait_for_function("!document.querySelector('audio').paused")
-    page.clock.install()
     page.get_by_label('Sleep timer').select_option('15')
+    page.wait_for_function("document.querySelector('.player select:last-of-type') !== null && Array.from(document.querySelectorAll('.player select')).some(s=>s.value==='active')")
+    page.clock.run_for(1000)
+    assert not page.locator('audio').evaluate('(a)=>a.paused')
     page.clock.fast_forward(16*60*1000)
+    page.clock.run_for(1000)
     page.get_by_text('Sleep timer ended.').wait_for()
     assert page.locator('audio').evaluate('(a)=>a.paused')
     assert not errors,errors
