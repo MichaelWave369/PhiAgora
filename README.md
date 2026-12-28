@@ -26,3 +26,15 @@ Select your authorized audio files; they are saved to IndexedDB on this device (
 
 ### Try on your phone (after review/merge)
 In GitHub repository Settings → Pages, select GitHub Actions as source. Run **Publish PhiAgora (manual)** from Actions on main. It builds and tests before deploying to the repository's Pages URL. No automatic deployment is configured. For local development use npm run dev; for a production preview use npm run build followed by npm run preview. Do not open dist/index.html directly; browser modules and service workers require an HTTP(S) origin. For local-first private media, use the same origin/profile when reopening.
+
+## Night library · December 27 expansion
+
+41 additional sections (12 h 26 min by listed chapter durations), bringing the catalog to 134 sections in ten editions. Exact 64 kbps Play URLs, readers and durations are taken from these LibriVox catalog pages:
+
+- [The Enchiridion — Epictetus](https://librivox.org/the-enchiridion-by-epictetus/) · 5 sections
+- [The Book of Tea — Kakuzō Okakura](https://librivox.org/the-book-of-tea-by-okakura-kakuzo/) · 6 sections
+- [Sidelights on Relativity — Albert Einstein](https://librivox.org/sidelights-on-relativity-by-albert-einstein/) · 2 sections
+- [Relativity: The Special and General Theory — Albert Einstein](https://librivox.org/relativity-by-albert-einstein/) · 13 sections
+- [The Problems of Philosophy — Bertrand Russell](https://librivox.org/the-problems-of-philosophy-by-bertrand-russell/) · 15 sections
+
+The **Play bedtime queue · 90 min timer** button replaces the current queue with The Book of Tea, The Enchiridion, Tao Teh King and Sidelights on Relativity. Each edition uses one reader; audio loudness, pacing and sleep suitability have not been measured. Repeat and shuffle are off for this queue; existing speed and volume are retained. Adjust the timer in the player (including up to eight hours), or turn it off. Bedtime listening is for winding down and learning while awake; it is not a claim of learning complex new material while asleep. Historical works are not modern scientific or medical guidance; LibriVox warns that some spoken formulas in Relativity contain transcription errors. Catalog provenance verified; live media playback and device sleep behavior are not verified by catalog inspection.

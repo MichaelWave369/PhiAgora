@@ -21,6 +21,12 @@ with sync_playwright() as p:
  page.wait_for_function("document.querySelector('audio').currentSrc.includes('_01_jung_64kb.mp3') && !document.querySelector('audio').paused && document.querySelector('audio').currentTime>0.1")
  assert len(attempts)>=2 and all('/collectedpapersonanalyticalpsychology_2011_librivox/' in x for x in attempts)
  page.get_by_role('button',name='Pause',exact=True).click()
+ page.get_by_role('button',name='Play bedtime queue · 90 min timer').click()
+ page.get_by_role('button',name='Queue (22)').wait_for()
+ page.wait_for_function("document.querySelector('audio').currentSrc.includes('/book_of_tea_librivox/') && !document.querySelector('audio').paused")
+ assert page.get_by_label('Sleep timer').input_value()=='active'
+ assert page.get_by_label('Repeat').input_value()=='off'
+ page.get_by_role('button',name='Pause',exact=True).click()
  assert page.get_by_role('link',name='Alan Watts · Official listening and streaming').count()==1
  print('PASS: no remote prefetch, Jung 43-section queue, actual native ended transitions with synthetic intercepted media, mobile layout, link-only portal')
  b.close()

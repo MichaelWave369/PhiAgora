@@ -1,6 +1,6 @@
 import {validEntry,type Entry} from './contracts.ts';
 export interface Edition {id:string;thinker:string;title:string;source:string;tracks:{id:string;title:string;reader:string;seconds:number;url:string}[]}
-// Exact chapter links from the named LibriVox catalog pages, checked 2026-12-20.
+// Exact chapter links from the named LibriVox catalog pages, checked 2026-12-20 (original five) and 2026-12-27 (night library).
 // No recording bytes are bundled or automatically fetched.
 export const editions:Edition[]=[
   {
@@ -693,9 +693,339 @@ export const editions:Edition[]=[
         "url": "https://www.archive.org/download/apology_plato_bn_librivox/apology_02_plato_64kb.mp3"
       }
     ]
+  },
+  {
+    "id": "epictetus",
+    "thinker": "Epictetus",
+    "title": "The Enchiridion",
+    "source": "https://librivox.org/the-enchiridion-by-epictetus/",
+    "tracks": [
+      {
+        "id": "epictetus-01",
+        "title": "Chapters 1–10",
+        "reader": "John Pederson",
+        "seconds": 500,
+        "url": "https://www.archive.org/download/enchiridion_2006_librivox/enchiridion_01_epictetus_64kb.mp3"
+      },
+      {
+        "id": "epictetus-02",
+        "title": "Chapters 11–20",
+        "reader": "John Pederson",
+        "seconds": 415,
+        "url": "https://www.archive.org/download/enchiridion_2006_librivox/enchiridion_02_epictetus_64kb.mp3"
+      },
+      {
+        "id": "epictetus-03",
+        "title": "Chapters 21–30",
+        "reader": "John Pederson",
+        "seconds": 648,
+        "url": "https://www.archive.org/download/enchiridion_2006_librivox/enchiridion_03_epictetus_64kb.mp3"
+      },
+      {
+        "id": "epictetus-04",
+        "title": "Chapters 31–40",
+        "reader": "John Pederson",
+        "seconds": 648,
+        "url": "https://www.archive.org/download/enchiridion_2006_librivox/enchiridion_04_epictetus_64kb.mp3"
+      },
+      {
+        "id": "epictetus-05",
+        "title": "Chapters 41–53",
+        "reader": "John Pederson",
+        "seconds": 615,
+        "url": "https://www.archive.org/download/enchiridion_2006_librivox/enchiridion_05_epictetus_64kb.mp3"
+      }
+    ]
+  },
+  {
+    "id": "tea",
+    "thinker": "Kakuzō Okakura",
+    "title": "The Book of Tea",
+    "source": "https://librivox.org/the-book-of-tea-by-okakura-kakuzo/",
+    "tracks": [
+      {
+        "id": "tea-01",
+        "title": "Chapters 1–2",
+        "reader": "Mike Rosenlof",
+        "seconds": 2199,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_1-2_kakuzo_64kb.mp3"
+      },
+      {
+        "id": "tea-02",
+        "title": "Chapter 3",
+        "reader": "Mike Rosenlof",
+        "seconds": 1250,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_3_kakuzo_64kb.mp3"
+      },
+      {
+        "id": "tea-03",
+        "title": "Chapter 4",
+        "reader": "Mike Rosenlof",
+        "seconds": 1371,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_4_kakuzo_64kb.mp3"
+      },
+      {
+        "id": "tea-04",
+        "title": "Chapter 5",
+        "reader": "Mike Rosenlof",
+        "seconds": 915,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_5_kakuzo_64kb.mp3"
+      },
+      {
+        "id": "tea-05",
+        "title": "Chapter 6",
+        "reader": "Mike Rosenlof",
+        "seconds": 1235,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_6_kakuzo_64kb.mp3"
+      },
+      {
+        "id": "tea-06",
+        "title": "Chapter 7",
+        "reader": "Mike Rosenlof",
+        "seconds": 530,
+        "url": "https://www.archive.org/download/book_of_tea_librivox/bookoftea_7_kakuzo_64kb.mp3"
+      }
+    ]
+  },
+  {
+    "id": "sidelights",
+    "thinker": "Albert Einstein",
+    "title": "Sidelights on Relativity",
+    "source": "https://librivox.org/sidelights-on-relativity-by-albert-einstein/",
+    "tracks": [
+      {
+        "id": "sidelights-01",
+        "title": "Ether and the Theory of Relativity",
+        "reader": "Paul Adams",
+        "seconds": 1606,
+        "url": "https://www.archive.org/download/sidelights_relativity_pa_librivox/sidelightsonrelativity_1_einstein_64kb.mp3"
+      },
+      {
+        "id": "sidelights-02",
+        "title": "Geometry and Experience",
+        "reader": "Paul Adams",
+        "seconds": 2218,
+        "url": "https://www.archive.org/download/sidelights_relativity_pa_librivox/sidelightsonrelativity_2_einstein_64kb.mp3"
+      }
+    ]
+  },
+  {
+    "id": "relativity",
+    "thinker": "Albert Einstein",
+    "title": "Relativity: The Special and General Theory",
+    "source": "https://librivox.org/relativity-by-albert-einstein/",
+    "tracks": [
+      {
+        "id": "relativity-00",
+        "title": "Preface",
+        "reader": "featherheadfop",
+        "seconds": 130,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_00_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-01",
+        "title": "Chapters 1–3: Space and coordinates",
+        "reader": "featherheadfop",
+        "seconds": 895,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_01-03_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-02",
+        "title": "Chapters 4–6: Galilean coordinates and relativity",
+        "reader": "Linda Leu",
+        "seconds": 638,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_04-06_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-03",
+        "title": "Chapters 7–9: Light, time and simultaneity",
+        "reader": "Peter Eastman",
+        "seconds": 1233,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_07-09_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-04",
+        "title": "Chapters 10–12: Distance and Lorentz transformations",
+        "reader": "David Barnes",
+        "seconds": 1030,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_10-12_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-05",
+        "title": "Chapters 13–15: Velocity and special relativity",
+        "reader": "Linda Leu",
+        "seconds": 1151,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_13-15_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-06",
+        "title": "Chapters 16–17: Experience and Minkowski space",
+        "reader": "featherheadfop",
+        "seconds": 862,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_16-17_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-07",
+        "title": "Chapters 18–20: General relativity and gravity",
+        "reader": "Laurie Anne Walden",
+        "seconds": 1178,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_18-20_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-08",
+        "title": "Chapters 21–23: Classical mechanics and rotating frames",
+        "reader": "Annie Coleman Rothenberg",
+        "seconds": 1254,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_21-23_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-09",
+        "title": "Chapters 24–26: Geometry and spacetime",
+        "reader": "Meredith Hughes",
+        "seconds": 1091,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_24-26_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-10",
+        "title": "Chapters 27–29: General relativity and gravitation",
+        "reader": "David Barnes",
+        "seconds": 1290,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_27-29_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-11",
+        "title": "Chapters 30–32: The universe",
+        "reader": "Linda Leu",
+        "seconds": 1166,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_30-32_einstein_64kb.mp3"
+      },
+      {
+        "id": "relativity-12",
+        "title": "Appendix III",
+        "reader": "ML Cohen",
+        "seconds": 1282,
+        "url": "https://www.archive.org/download/relativity_librivox/relativity_33_einstein_64kb.mp3"
+      }
+    ]
+  },
+  {
+    "id": "russell",
+    "thinker": "Bertrand Russell",
+    "title": "The Problems of Philosophy",
+    "source": "https://librivox.org/the-problems-of-philosophy-by-bertrand-russell/",
+    "tracks": [
+      {
+        "id": "russell-01",
+        "title": "Preface and Chapter I: Appearance and Reality",
+        "reader": "Leon Mire",
+        "seconds": 1070,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_01_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-02",
+        "title": "II: The Existence of Matter",
+        "reader": "Accent",
+        "seconds": 1194,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_02_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-03",
+        "title": "III: The Nature of Matter",
+        "reader": "Accent",
+        "seconds": 1200,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_03_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-04",
+        "title": "IV: Idealism",
+        "reader": "Rich Meyers",
+        "seconds": 972,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_04_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-05",
+        "title": "V: Knowledge by Acquaintance and Description",
+        "reader": "Nathalie J.",
+        "seconds": 1695,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_05_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-06",
+        "title": "VI: On Induction",
+        "reader": "Jim Eastman",
+        "seconds": 1002,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_06_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-07",
+        "title": "VII: Knowledge of General Principles",
+        "reader": "Professor Chronotis",
+        "seconds": 1016,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_07_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-08",
+        "title": "VIII: A Priori Knowledge",
+        "reader": "ML Cohen",
+        "seconds": 967,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_08_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-09",
+        "title": "IX: The World of Universals",
+        "reader": "Chris Masterson",
+        "seconds": 1264,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_09_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-10",
+        "title": "X: Knowledge of Universals",
+        "reader": "Chris Masterson",
+        "seconds": 1186,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_10_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-11",
+        "title": "XI: Intuitive Knowledge",
+        "reader": "Robert Scott",
+        "seconds": 1253,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_11_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-12",
+        "title": "XII: Truth and Falsehood",
+        "reader": "Professor Chronotis",
+        "seconds": 1061,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_12_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-13",
+        "title": "XIII: Knowledge, Error, and Probable Opinion",
+        "reader": "Chris Masterson",
+        "seconds": 1308,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_13_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-14",
+        "title": "XIV: Limits of Philosophical Knowledge",
+        "reader": "Jacob Miller",
+        "seconds": 1260,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_14_russell_64kb.mp3"
+      },
+      {
+        "id": "russell-15",
+        "title": "XV: The Value of Philosophy",
+        "reader": "Leon Mire",
+        "seconds": 988,
+        "url": "https://www.archive.org/download/problems_of_philosophy_librivox/problemsofphilosophy_15_russell_64kb.mp3"
+      }
+    ]
   }
 ];
-export function editionEntries(e:Edition):Entry[]{return e.tracks.map(t=>{const u=new URL(t.url);if(u.protocol!=='https:'||u.hostname!=='www.archive.org'||!u.pathname.startsWith('/download/')||!u.pathname.endsWith('_64kb.mp3')||!Number.isInteger(t.seconds)||t.seconds<=0)throw new Error('Unexpected source track');const entry:Entry={id:t.id,title:e.title+' · '+t.title,thinker:e.thinker,kind:'human-narration',rights:'public-domain-us',sourceUrl:e.source,mediaUrl:t.url,attribution:'LibriVox human reader: '+t.reader+(({jung:' · translated by Constance Ellen Long',meditations:' · translated by George Long',tao:' · translated by James Legge',plato:' · translated by Benjamin Jowett'} as Record<string,string>)[e.id]??''),rightsEvidence:'LibriVox catalog states recordings are public domain in the USA; verify local rights elsewhere. 2026-12-20.'};if(!validEntry(entry))throw new Error('Invalid source provenance');return entry;});}
+export function editionEntries(e:Edition):Entry[]{return e.tracks.map(t=>{const u=new URL(t.url);if(u.protocol!=='https:'||u.hostname!=='www.archive.org'||!u.pathname.startsWith('/download/')||!u.pathname.endsWith('_64kb.mp3')||!Number.isInteger(t.seconds)||t.seconds<=0)throw new Error('Unexpected source track');const entry:Entry={id:t.id,title:e.title+' · '+t.title,thinker:e.thinker,kind:'human-narration',rights:'public-domain-us',sourceUrl:e.source,mediaUrl:t.url,attribution:'LibriVox human reader: '+t.reader+(({jung:' · translated by Constance Ellen Long',meditations:' · translated by George Long',tao:' · translated by James Legge',plato:' · translated by Benjamin Jowett',epictetus:' · translated by Percy Ewing Matheson',relativity:' · translated by Robert W. Lawson'} as Record<string,string>)[e.id]??''),rightsEvidence:'LibriVox catalog states recordings are public domain in the USA; verify local rights elsewhere. '+(['epictetus','tea','sidelights','relativity','russell'].includes(e.id)?'2026-12-27.':'2026-12-20.')};if(!validEntry(entry))throw new Error('Invalid source provenance');return entry;});}
 export const catalog:Entry[]=editions.flatMap(editionEntries);
 export const providerLinks:Entry[]=[{id:'watts-official',title:'Official listening and streaming',thinker:'Alan Watts',kind:'historical-recording',rights:'provider-link-only',sourceUrl:'https://alanwatts.org/watts-streaming',mediaUrl:null,attribution:'Alan Watts Organization; provider controls access and recording provenance',rightsEvidence:'Official provider link only; no direct playback, download or redistribution permission asserted.'},{id:'ram-dass-official',title:'Here and Now podcast archive',thinker:'Ram Dass',kind:'historical-recording',rights:'provider-link-only',sourceUrl:'https://www.ramdass.org/format/ram-dass-here-and-now-podcast/',mediaUrl:null,attribution:'Ram Dass official podcast archive; verify individual episode content at provider',rightsEvidence:'Official provider link only; no media extraction or direct playback permission asserted.'}];
 export function editionQueue(ids:string[],chosen:string[],replace=false):string[]{return [...new Set(replace?chosen:[...ids,...chosen])];}
+
+// Solo readings selected for continuity of narrator, not measured sleep efficacy.
+export const bedtimeQueue= ['tea','epictetus','tao','sidelights'].flatMap(id=>editions.find(e=>e.id===id)!.tracks.map(t=>t.id));
