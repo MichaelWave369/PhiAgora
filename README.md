@@ -38,3 +38,35 @@ In GitHub repository Settings → Pages, select GitHub Actions as source. Run **
 - [The Problems of Philosophy — Bertrand Russell](https://librivox.org/the-problems-of-philosophy-by-bertrand-russell/) · 15 sections
 
 The **Play bedtime queue · 90 min timer** button replaces the current queue with The Book of Tea, The Enchiridion, Tao Teh King and Sidelights on Relativity. Each edition uses one reader; audio loudness, pacing and sleep suitability have not been measured. Repeat and shuffle are off for this queue; existing speed and volume are retained. Adjust the timer in the player (including up to eight hours), or turn it off. Bedtime listening is for winding down and learning while awake; it is not a claim of learning complex new material while asleep. Historical works are not modern scientific or medical guidance; LibriVox warns that some spoken formulas in Relativity contain transcription errors. Catalog provenance verified; live media playback and device sleep behavior are not verified by catalog inspection.
+
+## Four themed shelves - December 28 expansion
+
+16 requested works or clearly labeled selections, 453 additional sections (155 h 03 min by the source catalog durations); 26 editions and 587 sections total. The original bedtime queue and existing IDs remain unchanged. Each row is linked to its actual LibriVox catalog with exact 64 kbps play links, named readers and historical translator attribution where applicable. Zhuangzi is the Giles selection, not a complete Zhuangzi; Emerson is the single Self-Reliance essay and Tesla is the six autobiographical parts from My Inventions and Other Works. Historical texts are not current medical or scientific guidance. No audio is bundled.
+
+### Shadow and self
+
+- [The Interpretation of Dreams](https://librivox.org/the-interpretation-of-dreams-by-sigmund-freud/) - Sigmund Freud; 47 sections.
+- [Thus Spake Zarathustra](https://librivox.org/thus-spake-zarathustra-by-friedrich-nietzsche/) - Friedrich Nietzsche; 81 sections.
+- [Moral Letters to Lucilius](https://librivox.org/moral-letters-to-lucilius-epistulae-morales-ad-lucilium-by-lucius-annaeus-seneca/) - Lucius Annaeus Seneca; 125 sections.
+
+### Nature and the hills
+
+- [Walden](https://librivox.org/walden-by-henry-david-thoreau/) - Henry David Thoreau; 23 sections.
+- [Leaves of Grass](https://librivox.org/leaves-of-grass-by-walt-whitman/) - Walt Whitman; 34 sections.
+- [The Dhammapada](https://librivox.org/the-dhammapada-translated-by-f-max-mueller/) - Traditional Buddhist text; 7 sections.
+- [Bhagavad Gita](https://librivox.org/bhagavad-gita-by-sir-edwin-arnold/) - Traditional Hindu scripture; 19 sections.
+- [Musings of a Chinese Mystic — Selections from Chuang Tzu](https://librivox.org/musings-of-a-chinese-mystic-by-lionel-giles/) - Zhuangzi / Lionel Giles; 14 sections.
+
+### Bridge builders
+
+- [Self-Reliance (from Essays, First Series)](https://librivox.org/essays-first-series-by-ralph-waldo-emerson/) - Ralph Waldo Emerson; 1 sections.
+- [Narrative of the Life of Frederick Douglass](https://librivox.org/narrative-of-the-life-of-frederick-douglass-by-frederick-douglass/) - Frederick Douglass; 14 sections.
+- [The Souls of Black Folk](https://librivox.org/souls-of-black-folks-by-web-du-bois/) - W. E. B. Du Bois; 18 sections.
+- [Flatland: A Romance of Many Dimensions](https://librivox.org/flatland-a-romance-of-many-dimensions-by-edwin-abbott-abbott/) - Edwin Abbott Abbott; 9 sections.
+
+### Wonder with receipts
+
+- [On the Origin of Species (6th edition)](https://librivox.org/the-origin-of-species-by-natural-selection-by-charles-darwin/) - Charles Darwin; 29 sections.
+- [My Inventions (six autobiographical parts)](https://librivox.org/my-inventions-by-nikola-tesla/) - Nikola Tesla; 6 sections.
+- [Meditations on First Philosophy](https://librivox.org/meditations-on-first-philosophy-by-rene-descartes/) - René Descartes; 9 sections.
+- [Pragmatism](https://librivox.org/pragmatism-by-william-james/) - William James; 17 sections.
