@@ -3,3 +3,4 @@ export function nextId(s:ListenState, direction:1|-1=1,ended=false):string|null{
 export function shuffledQueue(queue:string[],current:string|null,random=Math.random):string[]{const q=queue.filter(i=>i!==current);for(let i=q.length-1;i>0;i--){const j=Math.floor(random()*(i+1));[q[i],q[j]]=[q[j],q[i]];}return current&&queue.includes(current)?[current,...q]:q;}
 export function timeLabel(seconds:number){if(!Number.isFinite(seconds)||seconds<0)return '0:00';const s=Math.floor(seconds);return Math.floor(s/60)+':'+String(s%60).padStart(2,'0');}
 export function sleepExpired(deadline:number|null,now=Date.now()){return deadline!==null&&Number.isFinite(deadline)&&now>=deadline;}
+export function fadeGain(deadline:number|null,now=Date.now(),windowMs=45000){if(deadline===null||!Number.isFinite(deadline))return 1;const left=deadline-now;if(left>=windowMs)return 1;if(left<=0)return 0;return left/windowMs;}

@@ -70,3 +70,27 @@ The **Play bedtime queue · 90 min timer** button replaces the current queue wit
 - [My Inventions (six autobiographical parts)](https://librivox.org/my-inventions-by-nikola-tesla/) - Nikola Tesla; 6 sections.
 - [Meditations on First Philosophy](https://librivox.org/meditations-on-first-philosophy-by-rene-descartes/) - René Descartes; 9 sections.
 - [Pragmatism](https://librivox.org/pragmatism-by-william-james/) - William James; 17 sections.
+
+## Listener desk · January 2, 2027
+
+Search, length filters, per-edition resume, device-only favorites, timestamped notes, keyboard seek, and a 45-second sleep fade are local to the browser. Nothing in that desk is uploaded. An optional ambient file loops under the voice on this device only; it is not mixed into the LibriVox files and it is not a medical or sleep-learning claim.
+
+Three named queues sit beside the original bedtime queue. Morning contemplation is the Enchiridion, As a Man Thinketh, and The Majesty of Calmness, with a 45-minute timer. Deep focus is the Meditations, then The Kybalion. Walk with the hills is The Book of Tea, the Dhammapada, and the Rubaiyat.
+
+## Echo editions · January 2, 2027
+
+7 solo-reader works, 69 sections (19 h 58 min by the catalog durations). Exact 64 kbps play links, reader labels, and durations were taken from the LibriVox catalog pages on 2027-01-02. Existing edition IDs are unchanged. No audio is bundled. Historical texts are not current scientific, legal, or medical guidance.
+
+### Keys of mind
+
+- [The Kybalion](https://librivox.org/the-kybalion-by-the-three-initiates-2/) - The Three Initiates, read by Audio Andrea; 16 sections.
+- [As a Man Thinketh](https://librivox.org/as-a-man-thinketh-by-james-allen-2/) - James Allen, read by Audio Andrea; 7 sections.
+- [The Majesty of Calmness](https://librivox.org/the-majesty-of-calmness-by-william-george-jordan/) - William George Jordan, read by Audio Andrea; 7 sections.
+- [Above Life's Turmoil](https://librivox.org/above-lifes-turmoil-by-james-allen/) - James Allen, read by Audio Andrea; 10 sections.
+
+### Liberty, verse, and the candle
+
+- [On Liberty](https://librivox.org/on-liberty-by-john-stuart-mill-2/) - John Stuart Mill, read by Bryn Roberts; 20 sections.
+- [The Chemical History of a Candle](https://librivox.org/the-chemical-history-of-a-candle-by-michael-faraday/) - Michael Faraday, read by Availle; 8 sections.
+- [The Rubaiyat of Omar Khayyam](https://librivox.org/the-rubaiyat-of-omar-khayyam-by-omar-khayyam/) - Omar Khayyam, translated by Edward FitzGerald, read by Alaaious; 1 section.
+

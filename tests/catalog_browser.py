@@ -13,8 +13,8 @@ with sync_playwright() as p:
  page.goto(os.environ.get('PHIAGORA_TEST_URL','http://127.0.0.1:4175/'))
  page.get_by_text('Ready. Press Play',exact=False).wait_for()
  assert not attempts
- assert page.locator("article.edition").count()==26
- for name,count in [("Original library",10),("Shadow and self",3),("Nature and the hills",5),("Bridge builders",4),("Wonder with receipts",4)]:
+ assert page.locator("article.edition").count()==33
+ for name,count in [("Original library",10),("Shadow and self",3),("Nature and the hills",5),("Bridge builders",4),("Wonder with receipts",4),("Keys of mind",4),("Liberty, verse, and the candle",3)]:
   assert page.get_by_role("region",name=name,exact=True).locator("article.edition").count()==count
  assert page.evaluate('document.documentElement.scrollWidth===innerWidth')
  page.locator('article.edition').filter(has_text='Carl Gustav Jung').get_by_role('button',name='Play edition').click()
